@@ -1,16 +1,18 @@
-## Hi there 👋
+# Howdy, I'm AmberWaffle
 
-<!--
-**AmberWaffle/AmberWaffle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Learning by breaking.
 
-Here are some ideas to get you started:
+> Hi everyone! I'm an ML engineer who enjoys film photography. Mostly Python & PyTorch. Speaks Russian. 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** TypeScript & React, C & Linux, JavaScript & React, PHP, Go & Docker, Kotlin & Android, Python & FastAPI
+
+### Off-screen
+
+- Into hiking
+- Weekends are for side projects and long walks
+
+### Who am I
+
+- 🔭 Currently building a weekend experiment
+- 📍 Based in Braga
+- 🌱 Learning Spanish and Portuguese
